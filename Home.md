@@ -51,7 +51,7 @@ This package contains the following files:
 
 ##  INSTALLATION:
 
-    see the INSTALL.txt file or the Installation Wiki page (https://github.com/iris-edu/aftershocks/wiki/Installation)
+    see the INSTALL.txt file or the Installation Wiki page https://github.com/iris-edu/aftershocks/wiki/Installation
 
 
 ## USAGE:
