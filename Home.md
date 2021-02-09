@@ -148,7 +148,6 @@ For additional configuration, please see the parameter file (aftershock_maps_par
       `[INFO] Done with figure aftershocks_dp: .../image/us7000asvb_aftershocks_dp_magnitude_vs_day.png`
       `[INFO] Done with figure aftershocks_dp: .../image/us7000asvb_aftershocks_dp_magnitude_vs_day.png`
 
-http://ds.iris.edu/files/products/aftershocks/github/image/us7000asvb_aftershocks_dp_location_map.png
 ![](https://ds.iris.edu/files/products/aftershocks/github/image/us7000asvb_aftershocks_dp_location_map.png)
     - Omit the -p option and have the script create all the indices listed by "map_list = [1, 2, 3, 4, 5, 6, 7]"
       in the parameter file:
