@@ -223,7 +223,7 @@ Or cite the following DOI:
 **doi:10.17611/dp/as.code.1**
 
 ##  HISTORY:
-- 2021-02-08 V.2021.039 FDSN R.2.1 public release
+- 2021-02-09 V.2021.040 FDSN R.2.1 public release
 - 2020-08-22 V.2020.236 FDSN support
 - 2020-08-01 V.2020.214 R2 in production.
 - 2014-12-17 R1, development and initial release.
