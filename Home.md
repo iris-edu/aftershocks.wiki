@@ -146,7 +146,9 @@ https://earthquake.usgs.gov/fdsnws/event/1/query?lat=54.84&lon=-159.27&minradius
 
     - To create more than one plot, run:
        src/aftershock_fdsn_maps.py -e us7000asvb -p 1,4 -x
-      This command also plots a location map (index 4, figure below) in addition the the seismicity may (index 1, figure above). 
+      This command also plots a location map (index 4, figure below) in addition the the seismicity may 
+      (index 1, figure above). 
+
       `[INFO] Done with figure aftershocks_dp: .../image/us7000asvb_aftershocks_dp_magnitude_vs_day.png`
       `[INFO] Done with figure aftershocks_dp: .../image/us7000asvb_aftershocks_dp_magnitude_vs_day.png`
 
