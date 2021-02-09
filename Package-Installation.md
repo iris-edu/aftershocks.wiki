@@ -29,9 +29,9 @@ switching to a different FDSN event service provider may require further tuning.
 ##  ETOPO REQUIREMENTS:
 
        This package uses ETOPO1 (a 1 arc-minute global relief model of Earth's surface) to draw topography when needed.
-       For this, it uses the ETOPO1 built using GMT 4.3.1 (ETOPO1_Ice_g_gmt4.grd, available from the NOAA website
-       https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registered/netcdf/). The
-       ETOPO1 file (~1 GB) should be download from NOAA at above URL and saved under the "assets" directory.
+       For this, it uses the ETOPO1 built using GMT 4.3.1 (ETOPO1_Ice_g_gmt4.grd, available from the NOAA website:
+https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registered/netcdf/ 
+       The ETOPO1 file (~1 GB) should be download from NOAA at above URL and saved under the "assets" directory.
        If you have the file saved in another location, make sure to point the parameter file to that location
        (see the "topo_file" parameter in the parameter file).
 
