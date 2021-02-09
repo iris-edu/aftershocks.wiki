@@ -215,8 +215,8 @@ All other parameters are optional. However, you may tune some of the parameters 
 To cite the use of this software reference:
 
 Hutko, A. R., M. Bahavar, C. Trabant, R. T. Weekly, M. Van Fossen, T. Ahern (2017), Data Products at the IRIS‐DMC: \
-Growth and Usage, Seismological Research Letters, 88, no. 3, https://doi.org/10.1785/0220160190.\
-\
+Growth and Usage, Seismological Research Letters, 88, no. 3, https://doi.org/10.1785/0220160190.
+
 
 Or cite the following DOI:
 
