@@ -213,9 +213,10 @@ To cite the use of this software reference:
 Hutko, A. R., M. Bahavar, C. Trabant, R. T. Weekly, M. Van Fossen, T. Ahern (2017), Data Products at the IRIS‐DMC: \
 Growth and Usage, Seismological Research Letters, 88, no. 3, https://doi.org/10.1785/0220160190.\
 \
+
 Or cite the following DOI:
 
-    doi:10.17611/dp/as.code.1
+**doi:10.17611/dp/as.code.1**
 
 ##  HISTORY:
 - 2021-02-08 V.2021.039 FDSN R.2.1 public release
