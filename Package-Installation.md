@@ -10,7 +10,7 @@ GCMT events (if any). Changing the FDSN (https://www.fdsn.org/webservices/) even
 as changing the parameters. However, some data centers may have slightly different configuration and as a result,
 switching to a different FDSN event service provider may require further tuning.
 
-##  PYTHON:
+##  PYTHON REQUIREMENTS:
 
        - this package has been tested under Python 3.8.3, Anaconda3-2020.07 on macOS 10.14.6, Windows 10.1903,
           and Linux CentOS7 (may work with older 3 versions).
@@ -26,7 +26,7 @@ switching to a different FDSN event service provider may require further tuning.
              . pillow               (tested with version 7.2.0)
              . scipy                (tested with version 1.5.2)
 
-##  ETOPO:
+##  ETOPO REQUIREMENTS:
 
        This package uses ETOPO1 (a 1 arc-minute global relief model of Earth's surface) to draw topography when needed.
        For this, it uses the ETOPO1 built using GMT 4.3.1 (ETOPO1_Ice_g_gmt4.grd, available from the NOAA website
