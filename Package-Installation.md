@@ -45,7 +45,7 @@ https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registe
             . "lib" directory has the library Python files.
             . "assets" empty reserved for the ETOPO1 file (~1 GB), should be downloaded from NOAA (see ETOPO REQUIREMENTS).
 
- ### CONFIGURING:
+ ### CONFIGURE:
 
         With Python configured, you should be able to run the package examples without further modifications. However:
         - if necessary, update the Python path on the first line of the src/aftershock_fdsn_maps.py
