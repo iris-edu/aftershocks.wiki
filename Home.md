@@ -81,14 +81,14 @@ See the INSTALL.txt file or visit the Installation Wiki page (https://github.com
 
 	    	index		description
 		=====		===========
-	    	0		Background seismicity within 100 km depth
-		1		Seismicity  within 10 days of mainshock
-	    	2		[requires GCMT solution] Aftershock distance along strike (nodal plane) vs day
-		3		[requires GCMT solution] Aftershock distance along strike (nodal plane) vs depth
-	    	4		Location of events within 10 days of mainshock
-		5		heatmap of the seismicity  within 10 days of mainshock
-	    	6		Animation of the seismicity  within 10 days of mainshock
-		7		Animation of the seismicity heatmap within 10 days of mainshock
+		0		Background seismicity within 100 km depth
+		1		Seismicity plot within 10 days of the mainshock
+		2		Aftershock distance along the strike (nodal plane) vs day
+		3		Aftershock distance along the strike (nodal plane) vs depth
+		4		Location of events within 10 days of the mainshock
+		5		heatmap of the the seismicity  within 10 days of the mainshock
+		6		Animation of the seismicity  within 10 days of the mainshock
+		7		Animation of the seismicity heatmap within 10 days of the mainshock
 
         -r --refid [event ID]       process this FDSN event ID as a reference event
 	    -s --scale [float]          ETOPO uses scale to reduce map resolution for maps that are zoomed in. 
