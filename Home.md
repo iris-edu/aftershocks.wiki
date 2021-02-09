@@ -149,8 +149,8 @@ https://earthquake.usgs.gov/fdsnws/event/1/query?lat=54.84&lon=-159.27&minradius
       This command also plots a location map (index 4, figure below) in addition the the seismicity may 
       (index 1, figure above). 
 
-      `[INFO] Done with figure aftershocks_dp: .../image/us7000asvb_aftershocks_dp_magnitude_vs_day.png`
-      `[INFO] Done with figure aftershocks_dp: .../image/us7000asvb_aftershocks_dp_magnitude_vs_day.png`
+      [INFO] Done with figure aftershocks_dp: .../image/us7000asvb_aftershocks_dp_magnitude_vs_day.png
+      [INFO] Done with figure aftershocks_dp: .../image/us7000asvb_aftershocks_dp_magnitude_vs_day.png
 
 ![](https://ds.iris.edu/files/products/aftershocks/github/image/us7000asvb_aftershocks_dp_location_map.png)
 
