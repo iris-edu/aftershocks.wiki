@@ -58,7 +58,7 @@ See the INSTALL.txt file or visit the Installation Wiki page (https://github.com
 
 ## USAGE:
    
-    aftershock_fdsn_maps.py (V.2020.266):
+    aftershock_fdsn_maps.py (V.2021.040):
 
     This is the Python code behind the IRIS DMC's Aftershocks Data product. It is capable of producing plots and 
     animations that are part of the IRIS DMC's Aftershocks Data product (http://ds.iris.edu/spud/aftershock).
