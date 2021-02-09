@@ -109,7 +109,7 @@ https://earthquake.usgs.gov/fdsnws/event/1/query?format=text&starttime=2020-07-2
              aftershock_fdsn_maps.py -v -e us7000asvb
         to create aftershock plots for event us7000asvb
 
-https://ds.iris.edu/ds/products/aftershocks/
+Go to https://ds.iris.edu/ds/products/aftershocks/ for samples
 
         For additional configuration, please see the parameter file (aftershock_maps_param.py)
 
