@@ -15,7 +15,7 @@ switching to a different FDSN event service provider may require further tuning.
        - this package has been tested under Python 3.8.3, Anaconda3-2020.07 on macOS 10.14.6, Windows 10.1903,
           and Linux CentOS7 (may work with older 3 versions).
 
-       - additional required Python module(s) with the tested version:
+       - additional required Python module(s) with the tested versions:
              . basemap              (tested with version 1.2.2)
              . basemap-data-hires   (tested with version 1.2.2)
              . ffmpeg               (tested with version 4.3.1)
