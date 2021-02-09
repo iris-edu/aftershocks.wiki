@@ -62,8 +62,12 @@ https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registe
     Run src/python aftershock_fdsn_maps.py with "-h" option (assuming you have properly configured your Python
     installation) and it will print a USAGE messages.
 
+    python src/python aftershock_fdsn_maps.py -h
+
     Run  "src/aftershock_fdsn_maps.py -e us7000asvb -p 1 -x"  to create a Seismicity plot within 10 days of the M 7.8
     Alaska event of July 22. The plot will appear under the image directory.
+
+    python src/python aftershock_fdsn_maps.py -e us7000asvb -p 1 -x
 
 
 ![](http://ds.iris.edu/files/products/aftershocks/github/image/us7000asvb_aftershocks_dp_magnitude_vs_day.png)
