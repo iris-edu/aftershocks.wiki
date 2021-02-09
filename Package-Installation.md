@@ -39,7 +39,7 @@ https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registe
 
 ## INSTALLATION:
 
-   ### UNPACKING:
+   ### UNPACK:
             . "src" directory contains the main code.
             . The parameter file is under the "param" directory.
             . "lib" directory has the library Python files.
