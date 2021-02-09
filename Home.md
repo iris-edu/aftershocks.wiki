@@ -126,9 +126,7 @@ https://ds.iris.edu/ds/products/aftershocks/
     Here is a sample URL to search for Alaska events with magnitude 6 and larger starting July 19, 2020 with 
     the output format as text.
 
-    https://earthquake.usgs.gov/fdsnws/event/1/query?lat=54.84&lon=-159.27&minradius=0&maxradius=2.698
-    &starttime=2020-07-19T06:12:44&mindepth=0&maxdepth=136.81&endtime=2020-08-01T06:12:44
-    &format=text&minmagnitude=6&maxmagnitude=10&nodata=404
+https://earthquake.usgs.gov/fdsnws/event/1/query?lat=54.84&lon=-159.27&minradius=0&maxradius=2.698&starttime=2020-07-19T06:12:44&mindepth=0&maxdepth=136.81&endtime=2020-08-01T06:12:44&format=text&minmagnitude=6&maxmagnitude=10&nodata=404
 
     We select the main event of M 7.8 on July 22 with event ID us7000asvb in the first column:
 
