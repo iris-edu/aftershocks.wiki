@@ -102,7 +102,8 @@ See the INSTALL.txt file or visit the Installation Wiki page (https://github.com
     Example:   
     
         From: 
-            https://earthquake.usgs.gov/fdsnws/event/1/query?format=text&starttime=2020-07-22&endtime=2020-07-23&minmag=6.8&nodata=404
+
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=text&starttime=2020-07-22&endtime=2020-07-23&minmag=6.8&nodata=404
 
         we obtain the event ID and then run:
              aftershock_fdsn_maps.py -v -e us7000asvb
