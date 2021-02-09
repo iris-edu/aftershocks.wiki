@@ -12,19 +12,19 @@ switching to a different FDSN event service provider may require further tuning.
 
 ##  PYTHON REQUIREMENTS:
 
-       - this package has been tested under Python 3.8.3, Anaconda3-2020.07 on macOS 10.14.6, Windows 10.1903,
+       this package has been tested under Python 3.8.3, Anaconda3-2020.07 on macOS 10.14.6, Windows 10.1903,
           and Linux CentOS7 (may work with older 3 versions).
 
-       - additional required Python module(s) with the tested versions:
-             . basemap              (tested with version 1.2.2)
-             . basemap-data-hires   (tested with version 1.2.2)
-             . ffmpeg               (tested with version 4.3.1)
-             . matplotlib           (tested with version 3.3.1)
-             . netCDF4              (tested with version 1.5.4)
-             . numpy                (tested with version 1.19.1)
-             . obspy                (tested with version 1.2.2)
-             . pillow               (tested with version 7.2.0)
-             . scipy                (tested with version 1.5.2)
+       additional required Python module(s) with the tested versions:
+        - basemap              (tested with version 1.2.2)
+        - basemap-data-hires   (tested with version 1.2.2)
+        - ffmpeg               (tested with version 4.3.1)
+        - matplotlib           (tested with version 3.3.1)
+        - netCDF4              (tested with version 1.5.4)
+        - numpy                (tested with version 1.19.1)
+        - obspy                (tested with version 1.2.2)
+        - pillow               (tested with version 7.2.0)
+        - scipy                (tested with version 1.5.2)
 
 ##  ETOPO REQUIREMENTS:
 
