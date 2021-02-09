@@ -1,3 +1,5 @@
+# Aftershocks Python 3 package
+
 Following all global earthquakes with magnitudes greater than 7, IRIS DMC Aftershocks data product 
 (http://ds.iris.edu/ds/products/aftershocks/) automatically generates a sequence of animations and figures and makes them 
  available to public via DMC's Searchable Product Depository, SPUD (http://ds.iris.edu/spud/aftershock). Starting on August 1, 
