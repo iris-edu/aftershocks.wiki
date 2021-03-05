@@ -63,7 +63,7 @@ See the INSTALL.txt file or visit the Installation Wiki page (https://github.com
     This is the Python code behind the IRIS DMC's Aftershocks Data product. It is capable of producing plots and 
     animations that are part of the IRIS DMC's Aftershocks Data product (http://ds.iris.edu/spud/aftershock).
 
-    The code can be configured via its parameter file "aftershock_maps_param.par" or via the command 
+    The code can be configured via its parameter file "aftershock_maps_param.py" or via the command 
     line arguments. Currently parameters are optimized for use with the Mercator map projection, NEIC/USGS FDSN 
     event services and GCMT event catalog. Changes in projection, resolution or data provider may require 
     parameter tuning and/or code update.
